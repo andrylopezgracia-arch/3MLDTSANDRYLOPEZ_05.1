@@ -1,0 +1,10 @@
+────────────────────────────────────────
+  Nombre    : Andry
+  Apellidos : Lopez
+  Edad      : 19
+  Teléfono  : 1294389458
+  Estatura  : 1.56 m
+  Género    : Masculino
+  Fecha     : 27/02/2026 22:37:45
+────────────────────────────────────────
+
